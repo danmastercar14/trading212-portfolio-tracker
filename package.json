@@ -1,0 +1,13 @@
+{
+  "name": "trading212-portfolio-tracker",
+  "version": "1.0.0",
+  "description": "Live stock portfolio tracker dashboard with Trading 212 Public API (v0) integration and CORS-safe read-only proxy.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node test/verify.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
