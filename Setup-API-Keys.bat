@@ -1,5 +1,5 @@
 @echo off
-title Trading 212 — API Key Setup
+title Trading 212 - API Key Setup
 cd /d "%~dp0"
 
 where node >nul 2>&1

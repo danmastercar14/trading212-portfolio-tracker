@@ -1,5 +1,5 @@
 @echo off
-title Trading 212 — Allow Android Phone on Home Wi-Fi
+title Trading 212 - Allow Android Phone on Home Wi-Fi
 echo ==============================================================
 echo    Allow Android Phone Access on Home Wi-Fi (Port 3212)
 echo ==============================================================

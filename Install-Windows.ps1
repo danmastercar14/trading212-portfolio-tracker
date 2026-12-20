@@ -3,7 +3,7 @@ $ErrorActionPreference = "Stop"
 
 Write-Host ""
 Write-Host "==============================================================" -ForegroundColor Cyan
-Write-Host "   Trading 212 Live Portfolio Tracker — Windows Installer" -ForegroundColor Cyan
+Write-Host "   Trading 212 Live Portfolio Tracker - Windows Installer" -ForegroundColor Cyan
 Write-Host "==============================================================" -ForegroundColor Cyan
 Write-Host ""
 

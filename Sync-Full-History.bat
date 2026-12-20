@@ -1,5 +1,5 @@
 @echo off
-title Trading 212 — Full History Sync
+title Trading 212 - Full History Sync
 cd /d "%~dp0"
 
 where node >nul 2>&1
